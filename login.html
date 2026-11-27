@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Old Harbour High School</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+
+    <!-- Group Members: -->
+    <!-- Sabrina Edwards # -->
+    <!-- Aaron Elliston # -->
+    <!-- Monecia Hamilton #2409578 -->
+    <!-- Josan Small #2501992 -->
+    <!-- Tutor & Lab Session: Ms. Sirsha Badhika | Friday 12:00 PM - 2:00 PM -->
+
+    <header>
+        <h1>Old Harbour High School</h1>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="login-section">
+            <h2>School Portal Login</h2>
+
+            <p>
+                Enter your username and password
+                to access the school portal.
+            </p>
+
+            <form id="login-form">
+                <label for="username">Username:</label>
+                <input type="text"
+                       id="username"
+                       placeholder="Enter username"
+                       required>
+
+                <label for="password">Password:</label>
+                <input type="password"
+                       id="password"
+                       placeholder="Enter password"
+                       required>
+
+                <button type="submit"><a href="Administrative.html" style="color: #ffffff;">Login</a></button>
+
+                <p id="login-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Old Harbour High School.
+            Educational Group Project.
+        </p>
+
+        <p>
+            33 South Street, Old Harbour,
+            St. Catherine, Jamaica
+        </p>
+    </footer>
+
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+
+</body>
+</html>

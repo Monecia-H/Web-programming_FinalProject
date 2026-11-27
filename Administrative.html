@@ -1,0 +1,176 @@
+<!--
+    Group Member: Aaron Elliston
+    ID#: 2409567
+    Lab Class: Friday 12-2
+    Administrative Interface Developer (Student 3)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Administrator Dashboard | Old Harbour High School</title>
+</head>
+<body>
+    <header>
+        <h1>Old Harbour High School</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="Administrative.html">Administrative</a>
+            <a href="finance.html">Finance</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="student-registry-section" class="admin-registry">
+            <span class="eyebrow">Administration</span>
+            <h2>Student Registration</h2>
+
+            <form action="" id="student-form">
+                <label for="studentID">Student ID:</label>
+                <input type="text"
+                       id="studentID"
+                       name="studentID"
+                       pattern="^STU-\d{4}-\d{3}$"
+                       placeholder="STU-0000-000"
+                       title="Format must be STU-YYYY-###"
+                       required>
+
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="fname" required>
+
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" required>
+
+                <label for="cohort">Cohort:</label>
+                <select name="cohort" id="cohort">
+                    <option value="spring">Spring 2026</option>
+                    <option value="fall">Fall 2026</option>
+                </select>
+
+                <button type="submit" id="submit-btn">Add Student</button>
+            </form>
+
+            <div class="table-container">
+                <table id="student-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Full Name</th>
+                            <th>Cohort</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="academic-matrix-section" class="academic-matrix">
+            <span class="eyebrow">Academic Records</span>
+            <h2>Academic Matrix - Student Grade Management</h2>
+
+            <form action="" id="grade-form">
+                <label for="grade-student-select">Select Student:</label>
+                <select name="grade-student-select" id="grade-student-select" required>
+                    <option value="">-- Choose a student --</option>
+                </select>
+
+                <label for="subject-select">Subject:</label>
+                <select name="subject-select" id="subject-select" required>
+                    <option value="">-- Choose Subject --</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Statistics">Statistics</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="Physics">Physics</option>
+                </select>
+
+                <label for="grade-score">Score (0-100):</label>
+                <input type="number" id="grade-score" min="0" max="100" required>
+
+                <button type="submit" id="grade-submit-btn">Save Grade</button>
+            </form>
+
+            <div class="table-container">
+                <table id="grade-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Subject</th>
+                            <th>Score</th>
+                            <th>Letter Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="instructor-workflow-section" class="workflow-section">
+            <span class="eyebrow">Academic Metrics</span>
+            <h2>Academic Metrics &amp; Subject Filter</h2>
+            <p>Filter saved grades by subject and review class summary metrics.</p>
+
+            <div class="filter-bar">
+                <label for="subjectFilter">Filter by Subject:</label>
+                <select id="subjectFilter" onchange="showGrades()">
+                    <option value="All">All Subjects</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Statistics">Statistics</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="Physics">Physics</option>
+                </select>
+            </div>
+
+            <div id="workflowStatus" class="status-msg"></div>
+
+            <div class="feature-container">
+                <div class="feature">
+                    <h4>Records Shown</h4>
+                    <p id="recordCount">0</p>
+                </div>
+                <div class="feature">
+                    <h4>Class Average</h4>
+                    <p id="averageScore">0.0%</p>
+                </div>
+                <div class="feature">
+                    <h4>Passing Grades (50+)</h4>
+                    <p id="passCount">0</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="grades-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Student Name</th>
+                            <th scope="col">Subject</th>
+                            <th scope="col">Score (%)</th>
+                            <th scope="col">Letter Grade</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="gradeTableBody">
+                        <tr>
+                            <td colspan="5">No grade records found.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Old Harbour High School. Educational Group Project.</p>
+        <p>33 South Street, Old Harbour, St. Catherine, Jamaica</p>
+    </footer>
+
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/admin.js" defer></script>
+</body>
+</html>

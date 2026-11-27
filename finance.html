@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Records | Old Harbour High School</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Sabrina Edwards # -->
+    <!-- Aaron Elliston # -->
+    <!-- Monecia Hamilton #2409578 -->
+    <!-- Josan Small #2501992 -->
+    <!-- Ms. Sirsha Badhika Friday 12-2pm -->
+    <!-- Old Harbour High School - 33 South Street, Old Harbour, St. Catherine, Jamaica -->
+
+    <header>
+        <h1>Old Harbour High School</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="Administrative.html">Administrative</a>
+            <a href="finance.html">Finance</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="finance">
+            <span class="eyebrow">Bursary &amp; Accounts</span>
+            <h2>Student Financial Records</h2>
+            <p>
+                View student tuition payments, outstanding balances, and payment statuses.
+            </p>
+        </section>
+
+        <section class="financial-records">
+            <span class="eyebrow">Transactions</span>
+            <h3>Record Student Payment</h3>
+
+            <form id="payment-form">
+                <label for="finance-student">Select Student:</label>
+                <select id="finance-student" required>
+                    <option value="">-- Select Student --</option>
+                </select>
+
+                <label for="tuition-amount">Tuition Amount (JMD):</label>
+                <input
+                    type="number"
+                    id="tuition-amount"
+                    placeholder="Enter tuition amount"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+
+                <label for="payment-amount">Payment Amount (JMD):</label>
+                <input
+                    type="number"
+                    id="payment-amount"
+                    placeholder="Enter payment amount"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+
+                <label for="payment-date">Payment Date:</label>
+                <input type="date" id="payment-date" required>
+
+                <button type="submit">Save Payment</button>
+
+                <p id="payment-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="financial-records">
+            <span class="eyebrow">Ledger</span>
+            <h3>Tuition Payment Records</h3>
+
+            <label for="finance-search">Search Student:</label>
+            <input
+                type="search"
+                id="finance-search"
+                placeholder="Search by student name or ID"
+            >
+
+            <div class="table-container">
+                <table id="finance-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Tuition (JMD)</th>
+                            <th>Amount Paid</th>
+                            <th>Balance</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="finance-list"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="financial-summary">
+            <span class="eyebrow">Overview</span>
+            <h3>Financial Summary</h3>
+
+            <div class="feature-container">
+                <div class="feature">
+                    <h4>Total Tuition</h4>
+                    <p id="total-tuition">J$0.00</p>
+                </div>
+                <div class="feature">
+                    <h4>Total Payments</h4>
+                    <p id="total-payments">J$0.00</p>
+                </div>
+                <div class="feature">
+                    <h4>Outstanding Balance</h4>
+                    <p id="total-balance">J$0.00</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="financial-report">
+            <span class="eyebrow">Export</span>
+            <h3>Financial Report</h3>
+            <p>Print the financial records for reporting.</p>
+            <button type="button" id="print-report">Print Report</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Old Harbour High School. Educational Group Project.</p>
+        <p>33 South Street, Old Harbour, St. Catherine, Jamaica</p>
+    </footer>
+    <script src="../js/auth.js defer"></script>
+    <script src="../js/finance.js" defer></script>
+</body>
+
+</html>

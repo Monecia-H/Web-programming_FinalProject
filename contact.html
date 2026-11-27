@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Old Harbour High School</title>
+
+    <!-- Linking CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Group Members: -->
+    <!-- Sabrina Edwards # -->
+    <!-- Aaron Elliston # -->
+    <!-- Monecia Hamilton #2409578 -->
+    <!-- Josan Small # -->
+    <!-- Tutor & Lab Session: Ms. Sirsha Badhika | Friday 12:00 PM - 2:00 PM -->
+
+    <!-- Website Header -->
+    <header>
+        <h1>Old Harbour High School</h1>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Contact Introduction -->
+        <section class="contact">
+            <h2><b><i>Contact Old Harbour High School</i></b></h2>
+
+            <p>
+                Have questions or need further assistance?
+                Use the contact form below to send
+                your inquiry.
+            </p>
+        </section>
+
+        <!-- School Contact Information -->
+        <section class="contact-info">
+            <h2><i>School Contact Information</i></h2>
+
+            <p>
+                <b>School:</b> Old Harbour High School
+            </p>
+
+            <p>
+                <b>Location:</b> 33 South Street, Old Harbour,
+                St. Catherine, Jamaica
+            </p>
+
+            <p>
+                <b>Telephone:</b> 876-236-5678
+            </p>
+
+            <p>
+                <b>Email:</b> oldharbourhigh@gmail.com
+            </p>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form">
+            <h2><i>Send Us a Message</i></h2>
+
+            <form id="contact-form">
+                <!-- Full Name -->
+                <label for="full-name">Full Name:</label>
+                <input type="text"
+                       id="full-name"
+                       name="fullName"
+                       placeholder="Enter your full name"
+                       minlength="2"
+                       maxlength="80"
+                       required>
+
+                <!-- Email Address -->
+                <label for="email">Email Address:</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <!-- Phone Number -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       placeholder="876-123-4567"
+                       pattern="\d{3}-\d{3}-\d{4}"
+                       title="Enter a phone number in the format 876-123-4567">
+
+                <!-- Subject -->
+                <label for="subject">Subject:</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Select a Subject</option>
+                    <option value="Admissions">Admissions</option>
+                    <option value="Academics">Academics</option>
+                    <option value="School Activities">School Activities</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                </select>
+
+                <!-- Message -->
+                <label for="message">Message:</label>
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          placeholder="Enter your message"
+                          minlength="10"
+                          maxlength="1000"
+                          required></textarea>
+
+                <!-- Submit Button -->
+                <button type="submit">Send Message</button>
+
+                <!-- Message Display -->
+                <p id="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer>
+        <p>&copy; 2026 Old Harbour High School. Educational Group Project.</p>
+        <p>33 South Street, Old Harbour, St. Catherine, Jamaica</p>
+    </footer>
+
+    <!-- Linking JavaScript -->
+    <script src="../js/main.js" defer></script>
+
+</body>
+</html>
